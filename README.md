@@ -20,6 +20,34 @@ The external quantum-internet literature supports the design position:
 
 The Wave 5 specifications — QNS Protocol v1.0, QDR Format v1.0, QDP Framework — live in [quantum-web-standards](https://github.com/aevov/quantum-web-standards), with the full wave-ladder mapping in [WAVE-LADDER.md](https://github.com/aevov/quantum-web-standards/blob/main/WAVE-LADDER.md). The ladder continues beyond Wave 5 to Wave 6.5 (the Third Computational Paradigm, emmanum — restricted record).
 
+## 🧠 Substrate record
+Generation 5.0 is the rung where the substrate class is stated as a whole rather than as a mesh property. The
+conditions it is graded on, the theory that supplies each one, and the qualified name for the quantum part of
+that set are published here:
+
+| Object | Repository |
+|---|---|
+| Condition set D-1 to D-4, SEC-1 to SEC-4, and the three-stage continuum | [physics-of-intelligence](https://github.com/aevov/physics-of-intelligence) |
+| The `Q-LBM` / `QLBM` descriptor, its collision census and the lineage of the substrate repositories | [QLBM](https://github.com/aevov/QLBM) |
+| The stage theories as papers, with DOIs | [auf-papers](https://github.com/aevov/auf-papers) |
+| The substrate ladder the mesh is sized on | [`Afolabi-LBM-170B-Lattice`](https://github.com/aevov/Afolabi-LBM-170B-Lattice) through [`-170S-Lattice`](https://github.com/aevov/Afolabi-LBM-170S-Lattice) |
+| A worked grade of a third party's brain model against the same conditions | [universal-brain-model](https://github.com/aevov/universal-brain-model) |
+
+"Autonomous Orbital Sovereignty: self-governing mesh nodes with biological-fidelity resonance" above is sense III
+of `LBM` — *Lattice Brain Mesh* — read at Wave 5: a mesh of nodes held as one coherence domain. The sense is
+defined, and separated from the numerical method and from third-party EEG models, in
+[§3 of physics-of-intelligence](https://github.com/aevov/physics-of-intelligence#3-what-lbm-names).
+The distinction between a coherence variable of the machine and a synchrony statistic computed over a recorded
+signal — which is what has to hold for the rung to mean what it says — is in
+[`delineations/08`](https://github.com/aevov/physics-of-intelligence/blob/main/delineations/08-the-three-senses-of-phase-lock.md).
+
+No grade above Wave 2 is published for any system, including this estate's own substrate: the ladder's
+conservative-minimum rule places a system at the highest rung all of whose criteria it meets, and the SEC
+conditions require an instrument run against a live endpoint, which has not been published. The October 2024
+Medium items at [medium.com/@wpwakanda](https://medium.com/@wpwakanda) — six, on 8 and 10 October 2024 — are the
+earliest third-party-verifiable statement of the mesh and verifiable-computation intent, not of the condition
+set; see [`delineations/05`](https://github.com/aevov/physics-of-intelligence/blob/main/delineations/05-october-2024-public-intent-record.md).
+
 ## 🏛️ Continuous Lineage
 Wakanda Technologies 5.0 is only possible through the rigorous foundations established in:
 - **Generation 4.0**: [The AUF and Quantum Mesh](https://github.com/aevov/wakanda-tech-4.0).
