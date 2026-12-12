@@ -27,6 +27,7 @@ that set are published here:
 
 | Object | Repository |
 |---|---|
+| The position the condition set formalises: seven papers, with the attribution record naming Ifá cosmology as the root | [philosophy-of-intelligence](https://github.com/aevov/philosophy-of-intelligence) · [its Space](https://huggingface.co/spaces/wpwakanda/philosophy-of-intelligence) · [dataset mirror](https://huggingface.co/datasets/wpwakanda/philosophy-of-intelligence-papers) |
 | Condition set D-1 to D-4, SEC-1 to SEC-4, and the three-stage continuum | [physics-of-intelligence](https://github.com/aevov/physics-of-intelligence) |
 | The `Q-LBM` / `QLBM` descriptor, its collision census and the lineage of the substrate repositories | [QLBM](https://github.com/aevov/QLBM) |
 | The stage theories as papers, with DOIs | [auf-papers](https://github.com/aevov/auf-papers) |
