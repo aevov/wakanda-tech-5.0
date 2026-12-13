@@ -33,6 +33,7 @@ that set are published here:
 | The stage theories as papers, with DOIs | [auf-papers](https://github.com/aevov/auf-papers) |
 | The substrate ladder the mesh is sized on | [`Afolabi-LBM-170B-Lattice`](https://github.com/aevov/Afolabi-LBM-170B-Lattice) through [`-170S-Lattice`](https://github.com/aevov/Afolabi-LBM-170S-Lattice) |
 | A worked grade of a third party's brain model against the same conditions | [universal-brain-model](https://github.com/aevov/universal-brain-model) |
+| The settlement credential that turns a coherence contribution measured on this mesh into an entitlement, designated 2026-12-12 | [aevcoin](https://github.com/aevov/aevcoin) · [its Space](https://huggingface.co/spaces/wpwakanda/aevcoin) — that record defines its mint rule against the SEC condition set at [`paper/aevcoin-waterchain.md:294-297`](https://github.com/aevov/aevcoin/blob/ff107e81a37c5e64f5a86826f6e00c86d1a5beb2/paper/aevcoin-waterchain.md#L294-L297); this repository states no supply, emission schedule or valuation |
 
 "Autonomous Orbital Sovereignty: self-governing mesh nodes with biological-fidelity resonance" above is sense III
 of `LBM` — *Lattice Brain Mesh* — read at Wave 5: a mesh of nodes held as one coherence domain. The sense is
