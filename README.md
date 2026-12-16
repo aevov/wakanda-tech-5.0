@@ -120,6 +120,18 @@ Wakanda Technologies 5.0 is only possible through the rigorous foundations estab
 - **Generation 3.0**: [The NeuroSymbolic Web3 Origins](https://github.com/aevov/wakanda-tech-3.0).
 - **Quantum Web Specifications**: [quantum-web-standards](https://github.com/aevov/quantum-web-standards).
 
+## The generation that follows this record
+[`aevov/openmeshwork`](https://github.com/aevov/openmeshwork) names the generation after this one, and its
+record's own subtitle reads "The aevov meshwork, published as Open SI's proposal for Wave 6 of the Afolabi
+Unified Framework ladder and carried as the Wakanda 6.0 generation." That record states it "is designated as
+Open SI's proposal for Wave 6, and it is the generation that follows `wakanda-tech-5.0`", and it places this
+bound on its own claim: "It is not a substrate specification and it asserts no measurement." It also states
+that the repository is not named `wakanda-tech-6.0`, the generation label being carried inside the record at
+its [LINEAGE.md](https://github.com/aevov/openmeshwork/blob/main/LINEAGE.md). The served pages are at
+[`huggingface.co/spaces/wpwakanda/openmeshwork`](https://huggingface.co/spaces/wpwakanda/openmeshwork), read
+on 16 December 2026 at the writer commit of that record's `README.md`,
+`0e83fd0321d0bbeacf6c75022d60588c1ea7ad24`.
+
 ## 🛡️ Official Authority
 Beware of imitators. WPWakanda LLC (Established 2019) is the only official source for these advancements.
 - **Primary Hub**: [wakanda.is](https://wakanda.is)
